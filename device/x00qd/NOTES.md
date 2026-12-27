@@ -5,7 +5,7 @@ Hardware: Qualcomm Snapdragon 636 (`SDM636`), `PM660` + `PM660L`, 4 GiB RAM, sin
 
 Kernel tree (external fork): [`getJv/linux` (`x00qd-omamobile` branch, commit `ad65fd202`)](https://github.com/getJv/linux/tree/x00qd-omamobile), based on `sdm660-mainline/linux` (`qcom-sdm660-6.12.y`, Linux `6.12.9+`). Built out-of-tree by merging `device/x00qd/kernel.config` on top of `arm64` `defconfig` (build commands are at the top of `kernel.config`). The live verification below ran on the equivalent working tree (`6.12.9+ #5 SMP PREEMPT aarch64`) before the commits were split for review and the panel compatible was renamed from `mdss,asus-x00qd-r63350-tm` to `asus,x00qd-r63350-tm` (`W=1` and `tools/kernel-pr-check` clean).
 
-Tracking issue: [#1421](https://github.com/derekross/omamobile/issues/1421).
+Tracking issue: [#1421](https://github.com/omamobile/omamobile/issues/1421).
 
 ## Boot Chain and `CONTRIBUTING.md` §3.1 (Single-Slot eMMC)
 
